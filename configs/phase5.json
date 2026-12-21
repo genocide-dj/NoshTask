@@ -1,0 +1,7 @@
+{
+  "work_size": 320,
+  "adaptive": {"block": 81, "offset": -3, "max_s": 95, "min_v": 55},
+  "watershed": {"peak_fraction": 0.45, "gap_px": 32, "min_radius": 12, "min_area_fraction": 0.003},
+  "ellipse": {"low_edge": 16, "high_edge": 44, "step": 22, "min_axis": 0.09, "max_axis": 0.94, "min_aspect": 0.47, "angles": 72, "search_radius": 4, "min_gradient": 13, "min_support": 0.29, "min_score": 0.42, "secondary_score": 0.72, "max_overlap": 0.22},
+  "grabcut": {"iterations": 2, "seed": 17, "margin": 0.055, "min_retained": 0.65, "max_growth": 1.28}
+}
