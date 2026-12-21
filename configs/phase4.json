@@ -1,0 +1,44 @@
+{
+  "blur": 5,
+  "s_max": 65,
+  "v_min": 135,
+  "open": 3,
+  "close": 7,
+  "min_area_fraction": 0.003,
+  "min_solidity": 0.75,
+  "min_circularity": 0.35,
+  "clip_limit": 2.0,
+  "tiles": 8,
+  "ellipse": {
+    "levels": [
+      65,
+      85,
+      105,
+      125,
+      145,
+      165,
+      185,
+      205,
+      225
+    ],
+    "canny": [
+      25,
+      75
+    ],
+    "min_axis_fraction": 0.065,
+    "max_axis_fraction": 0.88,
+    "min_aspect": 0.48,
+    "min_fit": 0.72,
+    "min_support": 0.48,
+    "min_gradient": 22,
+    "max_median_saturation": 100,
+    "max_overlap": 0.35
+  },
+  "refinement": {
+    "min_axis_fraction": 0.085,
+    "min_support": 0.55,
+    "minimum_value": 110,
+    "max_texture": 0.032,
+    "minimum_alignment": 1.8
+  }
+}
