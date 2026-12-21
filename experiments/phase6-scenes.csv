@@ -1,0 +1,5 @@
+scene,trial,method,images,mean_iou,median_iou,mean_dice,precision,recall,mean_ms,empty_predictions,zero_overlap,p95_ms
+grass,T13,Hybrid,5,0.653339,0.8368,0.707691,0.952336,0.749295,382.9,0,1,502.363
+patterned_mat,T13,Hybrid,3,0.726755,0.879682,0.818448,0.904688,0.850001,800.924,0,0,1016.491
+wood_counter,T13,Hybrid,12,0.942813,0.9783,0.969405,0.980333,0.949335,681.796,0,0,784.488
+printer,T13,Hybrid,2,0.972939,0.972939,0.986271,0.977407,0.997438,250.174,0,0,257.329

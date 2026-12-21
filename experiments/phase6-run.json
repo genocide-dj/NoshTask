@@ -1,0 +1,14 @@
+{
+  "eval_reference_sha256": "f0e5e4994c6601b9cbf87a9f907b19c34890818e26b9acfe14130370ab7024a0",
+  "dev_reference_sha256": "0bd231cdaecd27ac4b9de6c54d399964131290aefa963db27698ae55e5be769c",
+  "freeze_sha256": "e0e600a245329a05f7d92b38f30f31ee395f8ca904337d8d2e8250cdb5b84ce7",
+  "split_sha256": "07040255153d5b76d1e49f6f3a207c8cee5eebb965ccabc98355c0779c27b8b4",
+  "trial": "T13",
+  "git_head": "27e2e34",
+  "opencv": "4.12.0",
+  "numpy": "2.2.6",
+  "threads": 1,
+  "opencl": false,
+  "reviewer_confirmation": true,
+  "evaluator_sha256": "01e018115c8f9e2799341fc7bca63f72707dfb382328b0fdd855bd570a813c8c"
+}

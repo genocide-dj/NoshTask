@@ -1,0 +1,2 @@
+trial,method,images,mean_iou,median_iou,mean_dice,precision,recall,mean_ms,empty_predictions,zero_overlap,p95_ms
+T13,Hybrid,22,0.8503,0.956948,0.890873,0.970739,0.916788,590.872,0,1,872.222
