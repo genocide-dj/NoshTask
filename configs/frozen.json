@@ -1,0 +1,15 @@
+{
+  "trial": "T13",
+  "mean_dev_iou": 0.80738,
+  "dev_reference_sha256": "0bd231cdaecd27ac4b9de6c54d399964131290aefa963db27698ae55e5be769c",
+  "sha256_lf": {
+    "configs/phase5.json": "df474b8c8b477f1d38ada8fee6ae117811a0a26c8cd79c560134c8b8e258cef5",
+    "configs/phase4.json": "7b694ceffdeaee6913b05f528868a8b8266dbc4d99b3fdc2bba62d45b5062dda",
+    "metadata/splits.csv": "07040255153d5b76d1e49f6f3a207c8cee5eebb965ccabc98355c0779c27b8b4",
+    "src/advanced.py": "382647bd97885b4391426bdb11be76371163da8eb0fc9da65837b13c2353cdc7",
+    "src/phase5.py": "bd236bcbc4d52a8b418f61ec7180bf2ad5cfc56371da61bc24fdd7047d996aa1",
+    "src/classical.py": "17fb6408938aad4016ac91090310cd28501eb10fc46f0cfdb1cb4f88cda39364",
+    "src/phase4.py": "42da8a75deae819333e4d46d0ce4936bd629494718beb4c79497db7b0ad90674",
+    "experiments/phase5-per-image.csv": "57f4e22129239e45b298618bae2f789c87eacfd361fcbf4240eb921362bbb098"
+  }
+}
